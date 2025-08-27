@@ -1,0 +1,114 @@
+/* ===== CONFIGURAÇÃO GERAL ===== */
+body {
+  font-family: Arial, sans-serif; /* Fonte do site */
+  margin: 0; /* Remove espaçamento externo */
+  padding: 0; /* Remove espaçamento interno */
+  background: #fff; /* Fundo branco */
+  color: #333; /* Texto cinza escuro */
+}
+
+/* ===== CABEÇALHO ===== */
+.topo {
+  display: flex; /* Alinha itens lado a lado */
+  justify-content: space-between; /* Espaço máximo entre eles */
+  align-items: center; /* Centraliza verticalmente */
+  padding: 15px 30px; /* Espaçamento interno */
+  border-bottom: 1px solid #ddd; /* Linha separadora */
+}
+
+.logo {
+  font-size: 24px; /* Tamanho do texto */
+  font-weight: bold; /* Negrito */
+  letter-spacing: 2px; /* Espaçamento entre letras */
+}
+
+.topo nav ul {
+  list-style: none; /* Remove marcadores da lista */
+  display: flex; /* Alinha itens na horizontal */
+  gap: 20px; /* Espaçamento entre links */
+}
+
+.topo nav ul li a {
+  text-decoration: none; /* Remove sublinhado */
+  color: #333; /* Cor do texto */
+  font-weight: 500; /* Peso da fonte */
+}
+
+.icones {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espaçamento entre campo e ícones */
+}
+
+.icones input {
+  padding: 5px; /* Espaço interno do campo */
+}
+
+/* ===== FILTROS ===== */
+.filtros {
+  display: flex;
+  gap: 10px; /* Espaço entre selects */
+  padding: 10px 30px; /* Margens internas */
+  border-bottom: 1px solid #ddd; /* Linha separadora */
+}
+
+.filtros select {
+  padding: 5px; /* Espaço interno */
+}
+
+/* ===== LISTA DE PRODUTOS ===== */
+.produtos {
+  display: grid; /* Usa layout em grade */
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Colunas automáticas */
+  gap: 20px; /* Espaço entre cards */
+  padding: 40px 80px; /* Espaço interno */
+}
+
+.produto {
+  border: 1px solid #eee; /* Borda leve */
+  padding: 10px; /* Espaço interno */
+  text-align: center; /* Centraliza conteúdo */
+  position: relative; /* Necessário para posicionar a tag */
+}
+
+.produto img {
+  max-width: 100%; /* Imagem ocupa 100% do espaço */
+  height: auto; /* Mantém proporção */
+}
+
+.tag {
+  background: black; /* Fundo preto */
+  color: white; /* Texto branco */
+  font-size: 12px; /* Texto pequeno */
+  padding: 5px 10px; /* Espaçamento interno */
+  position: absolute; /* Posicionamento fixo no card */
+  top: 10px; /* Distância do topo */
+  left: 10px; /* Distância da esquerda */
+}
+
+.desconto{
+  color: rgb(0, 0, 0); /* Cor do desconto */
+  font-weight: ; /* Negrito */
+  background-color: #000;
+}
+
+.fonte-produto {
+  color: #000;
+  font-family: serif;
+  font-size: 18px; /* Diminui o tamanho da fonte */
+}
+.fundo-preto {
+  display: inline-block;    /* Faz o fundo envolver só o texto */
+  background: #000;         /* Fundo preto */
+  color: #fff;              /* Texto branco */
+  padding: 4px 8px;         /* Espaço interno opcional */
+  font-size: 12px;          /* Tamanho da fonte */
+}
+.preco {
+  color: #000;
+  font-weight: bold;
+  color: #000;
+  display: inline-block;
+  margin-top: 8px; /* Espaço abaixo do nome do produto */
+  font-size: 16px;
+}
